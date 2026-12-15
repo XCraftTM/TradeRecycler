@@ -1,0 +1,17 @@
+{
+ "required": true,
+ "package": "dev.traderecycler.mixin",
+ "compatibilityLevel": "JAVA_25",
+ "client": [
+  "AbstractContainerScreenAccessor",
+  "ClientPacketListenerMixin",
+  "ContainerScreenRenderMixin",
+  "ScreenWidgetsAccessor"
+ ],
+ "injectors": {
+  "defaultRequire": 1
+ },
+ "overwrites": {
+  "requireAnnotations": true
+ }
+}

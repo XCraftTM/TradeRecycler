@@ -1,0 +1,9 @@
+.gradle/
+.kotlin/
+build/
+versions/*/build/
+versions/*/.gradle/
+run/
+.idea/
+*.iml
+.stonecutter/

@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "${id}",
+	"version": "${version}",
+	"name": "${name}",
+	"description": "Client-side trade cycling helper: enchantment filter panel next to the villager trading screen.",
+	"authors": ["${author}"],
+	"contact": {},
+	"license": "${license}",
+	"icon": "assets/traderecycler/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.traderecycler.TradeRecycler"],
+		"modmenu": ["dev.traderecycler.config.ModMenuIntegration"]
+	},
+	"mixins": [
+		{
+			"config": "traderecycler.mixins.json",
+			"environment": "client"
+		}
+	],
+	"suggests": {
+		"modmenu": "*"
+	},
+	"depends": {
+		"fabricloader": ">=${loader}",
+		"minecraft": "~${minecraft}",
+		"java": ">=${java}",
+		"fabric-api": "*"
+	}
+}
