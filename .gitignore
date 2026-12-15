@@ -3,6 +3,7 @@
 build/
 versions/*/build/
 versions/*/.gradle/
+versions/*/logs/
 run/
 .idea/
 *.iml
