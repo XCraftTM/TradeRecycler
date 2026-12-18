@@ -14,7 +14,7 @@ plugins {
 stonecutter {
     // Alle Zielversionen. Neue Version = hier eintragen + versions/<ver>/gradle.properties anlegen.
     create(rootProject) {
-        versions("26.2", "26.3", "26.4")
+        versions("26.2", "26.3", "26.4", "26.4.1")
         vcsVersion = "26.2"
     }
 }

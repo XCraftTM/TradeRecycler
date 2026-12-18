@@ -1,6 +1,6 @@
 # TradeRecycler
 
-Client-side Fabric mod for **Minecraft 26.2, 26.3 and 26.4** that adds a trade-cycling panel to the left of the
+Client-side Fabric mod for **Minecraft 26.2, 26.3, 26.4 and 26.4.1** that adds a trade-cycling panel to the left of the
 villager trading screen. Built with [Stonecutter](https://stonecutter.kikugie.dev/) so more game
 versions can be added later.
 
@@ -87,13 +87,13 @@ mod binds no hotkeys, so the offhand key keeps its vanilla behaviour inside the 
 ### Installation
 
 1. **Server:** Make sure the server has the **[TradeCycle](https://modrinth.com/plugin/tradecycle/versions)** plugin installed.
-2. **Client:** Install [Fabric Loader](https://fabricmc.net/use/) `0.20.1+` for Minecraft `26.2`, `26.3` or `26.4`.
+2. **Client:** Install [Fabric Loader](https://fabricmc.net/use/) `0.20.1+` for Minecraft `26.2`, `26.3`, `26.4` or `26.4.1`.
 3. Put [Fabric API](https://modrinth.com/mod/fabric-api) into `mods/` (`0.161.0+26.2`,
-   `0.169.4+26.3` or `0.169.4+26.4`).
+   `0.169.4+26.3`, `0.169.4+26.4` or `0.170.0+26.4.1`).
 4. Put the TradeRecycler jar for your game version from [Releases](https://github.com/XCraftTM/TradeRecycler/releases) into `mods/` (`TradeRecycler-26.2-<version>.jar`,
-   `TradeRecycler-26.3-<version>.jar` or `TradeRecycler-26.4-<version>.jar`).
+   `TradeRecycler-26.3-<version>.jar`, `TradeRecycler-26.4-<version>.jar` or `TradeRecycler-26.4.1-<version>.jar`).
 5. Optional: [Mod Menu](https://modrinth.com/mod/modmenu) for the settings screen (`20.0.2` on
-   26.2, `21.0.3` on 26.3, `22.0.0-rc.1` on 26.4).
+   26.2, `21.0.3` on 26.3, `22.0.0-rc.1` on 26.4, `22.0.0-rc.2` on 26.4.1).
 
 TradeRecycler itself is installed **client-side only**, but it **requires the [TradeCycle](https://modrinth.com/plugin/tradecycle/versions) plugin on the server**.
 
@@ -138,7 +138,7 @@ If your server rate-limits the cycle command, raise `cycleDelayMs` (for example 
 This also runs the unit tests for the offer scanner. The jars land in `versions/<version>/build/libs/`. To start a development client:
 
 ```bash
-./gradlew :26.2:runClient   # or :26.3:runClient / :26.4:runClient
+./gradlew :26.2:runClient   # or :26.3:runClient / :26.4:runClient / :26.4.1:runClient
 ```
 
 ### Adding another Minecraft version
@@ -162,7 +162,7 @@ oldApiCall();
 settings.gradle.kts      Stonecutter version tree
 stonecutter.gradle.kts   active version (controller)
 build.gradle.kts         build script applied to every version
-versions/<version>/      per-version properties (26.2, 26.3, 26.4)
+versions/<version>/      per-version properties (26.2, 26.3, 26.4, 26.4.1)
 src/main/java/dev/traderecycler/
   TradeRecycler.java     client entrypoint, event registration
   config/                JSON config + Mod Menu settings screen
@@ -262,13 +262,13 @@ Die Mod belegt keine Tasten, die Offhand-Taste behält im Handelsfenster ihr Van
 ### Installation
 
 1. **Server:** Sicherstellen, dass das Plugin **[TradeCycle](https://modrinth.com/plugin/tradecycle/versions)** auf dem Server installiert ist.
-2. **Client:** [Fabric Loader](https://fabricmc.net/use/) `0.20.1+` für Minecraft `26.2`, `26.3` oder `26.4` installieren.
+2. **Client:** [Fabric Loader](https://fabricmc.net/use/) `0.20.1+` für Minecraft `26.2`, `26.3`, `26.4` oder `26.4.1` installieren.
 3. [Fabric API](https://modrinth.com/mod/fabric-api) in den Ordner `mods/` legen (`0.161.0+26.2`,
-   `0.169.4+26.3` bzw. `0.169.4+26.4`).
+   `0.169.4+26.3`, `0.169.4+26.4` bzw. `0.170.0+26.4.1`).
 4. Den passenden TradeRecycler-Jar aus den [Releases](https://github.com/XCraftTM/TradeRecycler/releases) in den Ordner `mods/` legen (`TradeRecycler-26.2-<version>.jar`,
-   `TradeRecycler-26.3-<version>.jar` bzw. `TradeRecycler-26.4-<version>.jar`).
+   `TradeRecycler-26.3-<version>.jar`, `TradeRecycler-26.4-<version>.jar` bzw. `TradeRecycler-26.4.1-<version>.jar`).
 5. Optional: [Mod Menu](https://modrinth.com/mod/modmenu) für den Einstellungsbildschirm (`20.0.2` für
-   26.2, `21.0.3` für 26.3, `22.0.0-rc.1` für 26.4).
+   26.2, `21.0.3` für 26.3, `22.0.0-rc.1` für 26.4, `22.0.0-rc.2` für 26.4.1).
 
 TradeRecycler selbst wird nur **auf dem Client** installiert, setzt aber zwingend das Server-Plugin **[TradeCycle](https://modrinth.com/plugin/tradecycle/versions)** voraus.
 
@@ -314,7 +314,7 @@ Dabei laufen auch die Unit-Tests des Angebotsscanners. Die Jars liegen danach in
 `versions/<version>/build/libs/`. Entwicklungsclient starten:
 
 ```bash
-./gradlew :26.2:runClient   # bzw. :26.3:runClient / :26.4:runClient
+./gradlew :26.2:runClient   # bzw. :26.3:runClient / :26.4:runClient / :26.4.1:runClient
 ```
 
 ### Weitere Minecraft-Version ergänzen
@@ -338,7 +338,7 @@ alterAufruf();
 settings.gradle.kts      Stonecutter-Versionsbaum
 stonecutter.gradle.kts   aktive Version (Controller)
 build.gradle.kts         Buildskript für jede Version
-versions/<version>/      Eigenschaften je Version (26.2, 26.3, 26.4)
+versions/<version>/      Eigenschaften je Version (26.2, 26.3, 26.4, 26.4.1)
 src/main/java/dev/traderecycler/
   TradeRecycler.java     Client-Einstiegspunkt, Event-Registrierung
   config/                JSON-Konfiguration + Mod-Menu-Einstellungen
